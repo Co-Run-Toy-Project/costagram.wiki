@@ -2,6 +2,7 @@
 ### 📅 Planning
 - 📖 Skill Spec
 - 📃 Feature List
+- 🎨 [Mock up](https://www.figma.com/file/sLRdgIQeX8RZwoszLRx6mh/Untitled?node-id=0%3A1&t=CMYqZu7fUfC2FdlQ-1)
 - :file_folder: Database
 ### 📚 Rule
 - Team Rule
