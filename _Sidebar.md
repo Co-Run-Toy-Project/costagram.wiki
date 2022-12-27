@@ -11,9 +11,7 @@
 ### :black_nib: Record
 <details>
 <summary>Daily Scrum</summary>
-<div markdown="1">
-* asdfasf
-</div>
+* asdfasdf
 </details>
 <details>
 <summary>회의록</summary>
