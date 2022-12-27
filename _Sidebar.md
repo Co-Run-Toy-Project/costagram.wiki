@@ -11,7 +11,7 @@
 ### :black_nib: Record
 <details>
 <summary>Daily Scrum</summary>
-[* asdfasdf](https://github.com/boostcamp-2020/Project09-A-Uber/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+<a href="https://www.webfx.com/tools/emoji-cheat-sheet/">
 </details>
 <details>
 <summary>회의록</summary>
