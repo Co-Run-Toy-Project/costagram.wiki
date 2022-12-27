@@ -14,7 +14,7 @@
 <summary>회의록</summary>
 
 <!--summary 아래 빈칸 공백 두고 내용을 적는공간-->
-- 여기에 회의록 적기
+[221227 회의록](https://github.com/Co-Run-Toy-Project/costagram/wiki/221227-%ED%9A%8C%EC%9D%98)
 
 </details>
 
