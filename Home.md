@@ -15,3 +15,5 @@
     </tr>
   </tbody>
 </table>
+
+:exclamation: 프로젝트에 대한 자세한 내용은 사이드바를 참고해주세요!
