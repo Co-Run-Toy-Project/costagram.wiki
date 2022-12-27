@@ -10,13 +10,11 @@
 - Coding Convention
 ### :black_nib: Record
 
-<details>
-<summary>Daily Scrum</summary>
+<details markdown="1">
+<summary>접기/펼치기</summary>
 
-<div markdown="1">
-![image](https://user-images.githubusercontent.com/100553086/209619482-b6868b8d-a6b9-4e37-a5e5-c1899518ae0c.png)
+<!--summary 아래 빈칸 공백 두고 내용을 적는공간-->
 
-</div>
 </details>
 <details>
 <summary>회의록</summary>
