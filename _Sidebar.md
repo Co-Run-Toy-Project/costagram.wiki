@@ -14,6 +14,7 @@
 <summary>접기/펼치기</summary>
 
 <!--summary 아래 빈칸 공백 두고 내용을 적는공간-->
+https://github.com/boostcamp-2020/Project09-A-Uber/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0
 
 </details>
 <details>
