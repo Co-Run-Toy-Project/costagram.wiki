@@ -12,7 +12,7 @@
 <details>
 <summary>Daily Scrum</summary>
 <div markdown="1">
-안녕
+- 안녕
 </div>
 </details>
 <details>
