@@ -7,11 +7,11 @@
 <table>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/dorrion"><br /><sub><b>김오은</b></sub></a><br /></td>
-      <td align="center"><a href="https://github.com/hun0613"><br /><sub><b>박성훈</b></sub></a><br /></td>
-    <td align="center"><a href="https://github.com/yeowool1010"><br /><sub><b>박여울</b></sub></a><br /></td>
-      <td align="center"><a href="https://github.com/rachelyu1025"><br /><sub><b>유은비</b></sub></a><br /></td>
-      <td align="center"><a href="https://github.com/Inside-eun"><br /><sub><b>최담은</b></sub></a><br /></td>
+      <td align="center"><a href="https://github.com/dorrion"><br /><sub><b>김오은</b></sub></a><br /><sub>BackEnd</sub><br /><sub>위키지기</sub></td>
+      <td align="center"><a href="https://github.com/hun0613"><br /><sub><b>박성훈</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
+    <td align="center"><a href="https://github.com/yeowool1010"><br /><sub><b>박여울</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
+      <td align="center"><a href="https://github.com/rachelyu1025"><br /><sub><b>유은비</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
+      <td align="center"><a href="https://github.com/Inside-eun"><br /><sub><b>최담은</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
     </tr>
   </tbody>
 </table>
