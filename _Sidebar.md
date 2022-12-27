@@ -17,9 +17,10 @@
 - 여기에 회의록 적기
 
 </details>
-<details>
+
+<details markdown="1">
 <summary>데일리스크럼</summary>
-<div markdown="1">
+
 데일리스크럼 적기
-</div>
+
 </details>
