@@ -1,4 +1,4 @@
-### Home
+### [Home](https://github.com/Co-Run-Toy-Project/costagram/wiki)
 ### 📅 Planning
 - 📖 Skill Spec
 - 📃 Feature List
