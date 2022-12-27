@@ -9,6 +9,7 @@
 - Commit Convention
 - Coding Convention
 ### :black_nib: Record
+
 <details>
 <summary>Daily Scrum</summary>
 
