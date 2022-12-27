@@ -21,6 +21,6 @@
 <details markdown="1">
 <summary>데일리스크럼</summary>
 
-데일리스크럼 적기
+- 데일리스크럼 적기
 
 </details>
