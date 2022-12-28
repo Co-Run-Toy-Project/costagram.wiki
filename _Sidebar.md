@@ -22,6 +22,6 @@
 <details markdown="1">
 <summary>데일리스크럼</summary>
 
-- 데일리스크럼 적기
+[221228-데일리스크럼](https://github.com/Co-Run-Toy-Project/costagram/wiki/221228-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
