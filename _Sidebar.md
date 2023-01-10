@@ -16,6 +16,8 @@
 
 <!--summary 아래 빈칸 공백 두고 내용을 적는공간-->
 [221227 회의록](https://github.com/Co-Run-Toy-Project/costagram/wiki/221227-%ED%9A%8C%EC%9D%98)
+[230110 회의록](https://github.com/Co-Run-Toy-Project/costagram/wiki/230110-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 
 </details>
 
