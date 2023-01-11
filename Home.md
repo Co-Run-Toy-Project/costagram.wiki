@@ -10,7 +10,7 @@
       <td align="center"><a href="https://github.com/dorrion"><br />
 <img src="https://user-images.githubusercontent.com/100553086/211719857-81b3238d-fee0-44e1-b7f7-0e13484c5623.jpg" width="100" /><br /><sub><b>김오은</b></sub></a><br /><sub>BackEnd</sub><br /><sub>위키지기</sub></td>
       <td align="center"><a href="https://github.com/hun0613"><br /><sub><b>박성훈</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
-    <td align="center"><a href="https://github.com/yeowool1010"><br />
+    <td align="center"><a href="https://github.com/yeowool1010">
 <img src="https://user-images.githubusercontent.com/99955022/211785785-85896f74-f4fc-45ff-ab34-083217dec997.jpg" width="100" />
 <br /><sub><b>박여울</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
       <td align="center">
