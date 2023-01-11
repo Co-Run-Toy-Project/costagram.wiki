@@ -17,4 +17,4 @@
 </table>
 
 
-<div style="width:10px height:12px">![유은비](https://user-images.githubusercontent.com/71588080/211711078-f5129efb-5881-46d8-b8cf-8e660ec2b898.jpeg)</div>
+<div>![유은비](https://user-images.githubusercontent.com/71588080/211711078-f5129efb-5881-46d8-b8cf-8e660ec2b898.jpeg)</div>
