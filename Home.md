@@ -10,11 +10,10 @@
       <td align="center"><a href="https://github.com/dorrion"><br /><sub><b>김오은</b></sub></a><br /><sub>BackEnd</sub><br /><sub>위키지기</sub></td>
       <td align="center"><a href="https://github.com/hun0613"><br /><sub><b>박성훈</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
     <td align="center"><a href="https://github.com/yeowool1010"><br /><sub><b>박여울</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
-      <td align="center"><a href="https://github.com/rachelyu1025"><br /><sub><b>유은비</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
+      <td align="center"><a href="https://github.com/rachelyu1025"><br /><img src="https://user-images.githubusercontent.com/71588080/211711078-f5129efb-5881-46d8-b8cf-8e660ec2b898.jpeg" width="50" height="60"><sub><b>유은비</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
       <td align="center"><a href="https://github.com/Inside-eun"><br /><sub><b>최담은</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
     </tr>
   </tbody>
 </table>
 
-<img src="https://user-images.githubusercontent.com/71588080/211711078-f5129efb-5881-46d8-b8cf-8e660ec2b898.jpeg" width="50" height="50">
 
