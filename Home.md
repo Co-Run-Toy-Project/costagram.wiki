@@ -3,6 +3,8 @@
 > 안녕하세요, 저희 Corun팀은 배움을 목적으로 5명이 모여 다양한 기술스택으로 토이프로젝트를 진행하고 있습니다.
 
 ### 팀원 소개
+![나](https://user-images.githubusercontent.com/71588080/211711078-f5129efb-5881-46d8-b8cf-8e660ec2b898.jpeg)
+
 
 <table>
   <tbody>
