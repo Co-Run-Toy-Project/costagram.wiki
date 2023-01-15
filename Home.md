@@ -17,7 +17,7 @@
 <br /><sub><b>박여울</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
       <td align="center">
 <a href="https://github.com/rachelyu1025"><br /><img src="https://user-images.githubusercontent.com/71588080/211711078-f5129efb-5881-46d8-b8cf-8e660ec2b898.jpeg" width="100"/><br /><sub><b>유은비</b></sub></a><br /><sub>FrontEnd</sub><br /><sub>팀장</sub></td>
-      <td align="center"><a href="https://github.com/Inside-eun"><br /><sub><b>최담은</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
+      <td align="center"><a href="https://github.com/Inside-eun"><img src="https://postfiles.pstatic.net/MjAyMzAxMTVfMTgy/MDAxNjczNzU3OTM1MDYx.kq6YePg9-s64_h1Mc2pSgCy-Rcj95s8os6pDnkmgFhMg.ElveKfV7ShIQmGWaLcs7g5BCIBQV4OxX9M8oOB-WHsUg.JPEG.cdam97/%EC%B5%9C%EB%8B%B4%EC%9D%80%EB%8B%98_%EB%A6%AC%ED%84%B0%EC%B9%98_012.jpg?type=w966" width="100"/><br /><sub><b>최담은</b></sub></a><br /><sub>FrontEnd</sub><br /></td>
     </tr>
   </tbody>
 </table>
