@@ -21,6 +21,8 @@
 
 [230117 회의록](https://github.com/Co-Run-Toy-Project/costagram/wiki/230117-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
+[230119 회의록](https://github.com/Co-Run-Toy-Project/costagram/wiki/230119-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 </details>
 
 <details markdown="1">
